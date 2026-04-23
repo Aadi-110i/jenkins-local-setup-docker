@@ -65,7 +65,15 @@ http://localhost:9090
 | `docker start jenkins` | Restart Jenkins |
 
 ## Screenshots
-*(Add screenshots here)*
+
+### Docker Commands — Pull, Run, Verify & Get Admin Password
+![Terminal showing docker pull, run, ps and initialAdminPassword commands](screenshots/terminal.png)
+
+### Docker Desktop — Jenkins Image Pulled Successfully
+![Docker Desktop showing jenkins/jenkins:lts image](screenshots/docker-desktop.png)
+
+### Jenkins Dashboard — Browser Access Verified
+![Jenkins Welcome page running at localhost:9090](screenshots/jenkins-browser.png)
 
 ## Result
 Jenkins installed successfully using Docker and accessible at http://localhost:9090.
